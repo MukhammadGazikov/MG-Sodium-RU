@@ -1,0 +1,20 @@
+{
+  "embeddium.conflicting_mod": "Emberbium обнаружил моды, которые могут вызывать ошибки графики или вылеты. Разработчики рекомендуют удалить несовместимые моды. Список ниже.",
+  "embeddium.conflicting_mod_list": "[{2}]",
+  "embeddium.search_bar_empty": "Поиск настроек...",
+  "embeddium.options.added_by_mod_string": "Добавлено модом: %s",
+  "embeddium.options.fullscreen.resolution.tooltip": "Разрешение игры в полноэкранном режиме. Меньшее число пикселей снижает нагрузку на видеокарту, но делает изображение менее чётким.",
+  "embeddium.options.use_quad_normals_for_lighting.name": "Точные тени на сложных блоках",
+  "embeddium.options.use_quad_normals_for_lighting.tooltip": "Рассчитывает тени по реальному наклону граней нестандартных блоков. Освещение таких моделей выглядит естественнее. Работает только при выключенном экспериментальном освещении Forge.",
+  "embeddium.options.use_render_pass_optimization.name": "Оптимизация прозрачных текстур",
+  "embeddium.options.use_render_pass_optimization.tooltip": "Автоматически выбирает более лёгкий способ отрисовки, если текстура блока помечена как прозрачная, но на деле непрозрачная (или наоборот). Это сокращает лишнюю работу видеокарты. Не действует при включённых шейдерах.",
+  "embeddium.options.use_hidden_block_skip.name": "Пропуск полностью скрытых блоков",
+  "embeddium.options.use_hidden_block_skip.tooltip": "При построении геометрии чанка не обрабатывает блоки, все шесть граней которых закрыты соседними блоками. Так чанки могут обновляться быстрее. На видимые блоки в норме не влияет.",
+  "embeddium.options.chunk_fade_in.name": "Плавное появление чанков",
+  "embeddium.options.chunk_fade_in.tooltip": "Новые чанки плавно проявляются из тумана вместо резкого появления. Чанки, которые уже видны, не требуют дополнительной работы. При активных шейдерах эффект не работает.",
+  "embeddium.options.chunk_fade_in_duration.name": "Время появления чанков",
+  "embeddium.options.chunk_fade_in_duration.tooltip": "Сколько времени занимает плавное появление нового чанка. Меньше — мир появляется быстрее, больше — переход выглядит плавнее. Работает только при включённом плавном появлении.",
+  "embeddium.options.chunk_fade_in_duration.value": "%s мс",
+  "embeddium.options.menu_animations.name": "Плавная анимация меню",
+  "embeddium.options.menu_animations.tooltip": "Включает плавные переходы, анимации кнопок, ползунков и вкладок в меню графики. Если хочешь мгновенную реакцию интерфейса без анимаций, выключи."
+}
